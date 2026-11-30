@@ -24,3 +24,4 @@ English email designs and the images they use. Download an HTML file to preview 
 ## Campaigns
 
 - [Black Friday email](campaigns/black-friday/email.html) · [Hero](campaigns/black-friday/hero.png) · [Full preview](campaigns/black-friday/full.png)
+- [Cyber Monday email](campaigns/cyber-monday/email.html) · [Hero](campaigns/cyber-monday/hero.jpg)
